@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "184886131787",
+    "project_id": "sma-by-divergent",
+    "storage_bucket": "sma-by-divergent.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:184886131787:android:83147177c04be7809f61ce",
+        "android_client_info": {
+          "package_name": "com.example.social_media_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuiBazWOVG5SyS-tr_EzFPEk8JCagpWAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
